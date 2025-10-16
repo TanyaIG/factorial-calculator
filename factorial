@@ -1,0 +1,15 @@
+import math
+
+def calculate_factorial():
+    try:
+        number = int(input("Введите положительное целое число: "))
+        if number < 0:
+            print("Ошибка: число должно быть положительным!")
+            return
+        result = math.factorial(number)
+        print(f"Факториал числа {number} равен {result}")
+    except ValueError:
+        print("Ошибка: введите корректное целое число!")
+
+if __name__ == "__main__":
+    calculate_factorial()
